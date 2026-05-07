@@ -1,0 +1,308 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../styles/index.css'; // I will create this file next for scoped landing page styles
+
+import fbRating from '../assets/images/facebook-rating.png';
+import googleRating from '../assets/images/google-rating.png';
+import heroBg from '../assets/images/healthyairfl2(1).jpg';
+---
+
+<Layout title="Trusted HVAC Company in Naples, FL | Expert AC Services">
+  <!-- HEADER -->
+  <nav class="main-header">
+    <div class="container header-container">
+      <div class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--action-pink)" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        <span>NaplesHVAC</span>
+      </div>
+      <a href="tel:+1234567890" class="header-phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        (555) 123-4567
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero" style={`background-image: url('${heroBg.src}');`}>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text-box">
+        <h1>Your Trusted HVAC Company in Naples, FL</h1>
+        <p class="subtitle">Providing top-tier AC repair, installation, and maintenance to keep your home cool and comfortable year-round.</p>
+        
+        <div class="hero-ratings">
+          <img src={fbRating.src} alt="Facebook Rating" />
+          <img src={googleRating.src} alt="Google Rating" />
+        </div>
+        
+        <ul class="checkmarks">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            24/7 Emergency AC Service Available
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Licensed, Insured & Highly Trained Technicians
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            100% Satisfaction Guarantee on All Work
+          </li>
+        </ul>
+
+        <div class="hero-ctas">
+          <a href="tel:+1234567890" class="btn-primary">Call Now</a>
+        </div>
+      </div>
+      <div class="hero-form-wrapper">
+        <div class="hero-form-box">
+          <h3>Get an HVAC Estimate</h3>
+          <form class="lead-form" netlify name="hero-estimate-form">
+            <div class="form-group">
+              <label for="hero-name">Full Name</label>
+              <input type="text" id="hero-name" name="name" required placeholder="John Doe" />
+            </div>
+            <div class="form-group">
+              <label for="hero-phone">Phone Number</label>
+              <input type="tel" id="hero-phone" name="phone" required placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="hero-service">Service Needed</label>
+              <select id="hero-service" name="service" required>
+                <option value="">Select a service...</option>
+                <option value="repair">AC Repair</option>
+                <option value="install">AC Installation</option>
+                <option value="maintenance">Maintenance</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-primary form-submit">Request Estimate</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SOCIAL PROOF SECTION -->
+  <section class="social-proof bg-white">
+    <div class="container">
+      <h2 class="section-title" style="margin-bottom: 1.5rem;">An HVAC company in Naples you can trust</h2>
+      
+      <div class="google-badge-widget">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google" class="google-badge-logo" />
+        <div class="google-badge-info">
+          <span class="badge-rating">5.0</span>
+          <div class="stars">
+             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <span class="badge-text">(50+ reviews)</span>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        {Array.from({ length: 6 }).map((_, i) => (
+          <div class="review-card">
+            <div class="review-header">
+              <div class="stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo" class="google-logo" />
+            </div>
+            <p class="review-text">"Outstanding service! The technician was very professional and fixed our AC unit quickly right here in Naples. Highly recommend!"</p>
+            <p class="review-author">- Happy Customer {i + 1}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM PHOTOS SECTION -->
+  <section class="team-photos bg-light">
+    <div class="container">
+      <h2 class="section-title">See our team at work right here in Naples</h2>
+      <div class="photos-grid">
+        {Array.from({ length: 6 }).map((_, i) => (
+          <div class="photo-card">
+            <img src="/images/team.png" alt={`HVAC Team at work ${i + 1}`} loading="lazy" />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services bg-white">
+    <div class="container">
+      <h2 class="section-title">Our HVAC services in Naples</h2>
+      <div class="services-grid">
+        {['AC Repair', 'AC Installation', 'AC Replacement', 'Maintenance Tune-ups', 'Indoor Air Quality', 'Duct Cleaning & Repair'].map((service, i) => (
+          <div class="service-widget">
+            <div class="service-image">
+              <img src="/images/service.png" alt={service} loading="lazy" />
+              <div class="service-icon-overlay">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+            </div>
+            <div class="service-content">
+              <h3>{service}</h3>
+              <p>Professional {service.toLowerCase()} tailored for Naples homes to ensure maximum efficiency and comfort.</p>
+              <a href="#estimate-form" class="service-link">Learn More <span>&rarr;</span></a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE AREA SECTION -->
+  <section class="service-area bg-light">
+    <div class="container">
+      <h2 class="section-title">Our service area</h2>
+      <div class="split-layout">
+        <div class="cities-list">
+          <h3>Proudly Serving Naples & Surrounding Areas</h3>
+          <p>We provide fast, reliable HVAC services to Southwest Florida. If you're in our service area, we're ready to help.</p>
+          <ul>
+            <li>Naples</li>
+            <li>Marco Island</li>
+            <li>Bonita Springs</li>
+            <li>Estero</li>
+            <li>Fort Myers</li>
+            <li>Cape Coral</li>
+            <li>Golden Gate</li>
+            <li>Immokalee</li>
+          </ul>
+        </div>
+        <div class="map-placeholder">
+          <div class="map-inner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="map-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <p>Google Maps Widget Placeholder</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & FORM SECTION -->
+  <section id="estimate-form" class="cta-section">
+    <div class="container">
+      <div class="cta-container">
+        <div class="cta-text">
+          <h2>Ready to upgrade your comfort?</h2>
+          <p>Contact us today for a free estimate or to schedule emergency service.</p>
+          <div class="contact-info">
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span>(555) 123-4567</span>
+            </div>
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <span>service@napleshvac.com</span>
+            </div>
+          </div>
+        </div>
+        <div class="cta-form-box">
+          <h3>Get a Free Estimate</h3>
+          <form class="lead-form" netlify name="estimate-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required placeholder="John Doe" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service...</option>
+                <option value="repair">AC Repair</option>
+                <option value="install">AC Installation</option>
+                <option value="maintenance">Maintenance</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <button type="submit" class="btn-primary form-submit">Request Estimate</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US SECTION -->
+  <section class="why-choose-us bg-white">
+    <div class="container">
+      <h2 class="section-title">Choose us as your Naples HVAC company</h2>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          </div>
+          <h3>Punctual Service</h3>
+          <p>We know your time is valuable. Our technicians arrive on time and fully equipped to resolve your HVAC issues efficiently.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">
+             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3>Upfront Pricing</h3>
+          <p>No hidden fees or surprises. We provide clear, honest pricing before any work begins so you can make an informed decision.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          </div>
+          <h3>Expert Technicians</h3>
+          <p>Our team consists of highly trained, certified professionals who stay updated on the latest HVAC technologies and best practices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="main-footer bg-deep-blue">
+    <div class="container footer-container">
+      <div class="footer-info">
+        <div class="logo footer-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--action-pink)" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          <span>NaplesHVAC</span>
+        </div>
+        <p>Your trusted partner for all HVAC repair, installation, and maintenance needs in Naples, FL and surrounding areas.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#service-area">Service Area</a></li>
+          <li><a href="#estimate-form">Get an Estimate</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>123 Cooling Way, Naples, FL 34102</p>
+        <p>Phone: (555) 123-4567</p>
+        <p>Email: service@napleshvac.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {new Date().getFullYear()} NaplesHVAC. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING WIDGET -->
+  <a href="tel:+1234567890" class="floating-call-widget">
+    <div class="floating-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+    </div>
+    <span class="floating-text">Call Now</span>
+  </a>
+</Layout>
